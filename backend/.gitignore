@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.test
+!.env.example
+uploads/
+tmp/
+generated/
+*.log
+.DS_Store
+coverage/
+.nyc_output/
+*.tsbuildinfo

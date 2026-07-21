@@ -1,0 +1,69 @@
+# Dependencies
+node_modules/
+
+# Environment / secrets
+.env
+.env.test
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+**/.env
+!**/.env.example
+
+# Backend runtime / build
+backend/node_modules/
+backend/dist/
+backend/uploads/
+backend/tmp/
+backend/generated/
+backend/coverage/
+backend/.nyc_output/
+backend/*.tsbuildinfo
+
+# Frontend build / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/coverage/
+frontend/.vercel/
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+.cursor/
+
+# Keys / certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Test / coverage (any package)
+coverage/
+.nyc_output/
+
+# Misc
+*.tsbuildinfo
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
